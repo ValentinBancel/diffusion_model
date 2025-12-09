@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Training artifacts
+datasets/
+checkpoints/
+logs/
+generated_images/
+generated_samples/
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+
+# Dataset preview
+dataset_preview.png
+
+# macOS
+.DS_Store
